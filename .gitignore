@@ -1,0 +1,30 @@
+# Virtual env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editors
+.vscode/
+.idea/
+
+# Artifacts
+logs/*.log
+outputs/checkpoints/*
+outputs/plots/*
+features/*.npz
+models/*.pth
+models/*.pt
+
+# OS
+Thumbs.db
+.DS_Store
+
+
+# Trained pipelines and data
+models/*.joblib
+outputs/
+/data/
+*.csv
